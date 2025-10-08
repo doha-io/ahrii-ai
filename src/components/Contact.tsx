@@ -70,7 +70,7 @@ const ImageBlock = styled.div`
     order: 1;
     img {
       width: 80%; /* ✅ 모바일에서 크기 축소 */
-      max-width: 380px;
+      max-width: 400px;
     }
   }
 `;

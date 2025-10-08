@@ -6,8 +6,6 @@ import Contact from '../components/Contact';
 
 const MainWrapper = styled.main`
   margin: 0 auto;
-  @media (max-width: 768px) {
-  }
 `;
 
 export const Section = styled.section`
@@ -15,11 +13,19 @@ export const Section = styled.section`
   margin: 0 auto;
   padding: 60px 0;
   max-width: ${({ theme }) => theme.layout.maxWidth};
+
+  @media (max-width: 840px) {
+    padding: 30px;
+  }
 `;
 
 export const ColContainer = styled.div`
   display: flex;
   flex-direction: column;
+
+  @media (max-width: 840px) {
+    text-align: center;
+  }
 `;
 
 export const RowContainer = styled.div`
@@ -42,6 +48,14 @@ export const SectionTitle = styled.h1`
   padding: 20px 40px 0 0;
   color: ${({ theme }) => theme.colors.white};
   background-color: ${({ theme }) => theme.colors.text};
+
+  @media (max-width: 840px) {
+    height: 80px;
+    font-size: 2rem;
+    padding: 10px;
+    margin-left: 0;
+    margin-right: 0;
+  }
 `;
 
 const Main: React.FC = () => {
@@ -50,14 +64,7 @@ const Main: React.FC = () => {
       <About />
       <Line />
 
-      <Section id='publications'>
-        <ColContainer>
-          <RowContainer>
-            <SectionTitle>Publications</SectionTitle>
-          </RowContainer>
-          <Publications />
-        </ColContainer>
-      </Section>
+      <Publications />
       <Line />
 
       <Contact />
