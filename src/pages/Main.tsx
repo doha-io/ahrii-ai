@@ -2,6 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 import About from '../components/About';
 import Publications from '../components/Publications';
+import Contact from '../components/Contact';
 
 const MainWrapper = styled.main`
   margin: 0 auto;
@@ -43,12 +44,6 @@ export const SectionTitle = styled.h1`
   background-color: ${({ theme }) => theme.colors.text};
 `;
 
-const Paragraph = styled.p`
-  font-size: 1.05rem;
-  line-height: 1.8;
-  color: ${({ theme }) => theme.colors.text};
-`;
-
 const Main: React.FC = () => {
   return (
     <MainWrapper>
@@ -63,17 +58,9 @@ const Main: React.FC = () => {
           <Publications />
         </ColContainer>
       </Section>
-
       <Line />
 
-      <Section id='contact'>
-        <ColContainer>
-          <SectionTitle>Contact</SectionTitle>
-          <Paragraph>
-            📧 ahrii-kim@email.com 🌐 <a href='#'>GitHub</a>
-          </Paragraph>
-        </ColContainer>
-      </Section>
+      <Contact />
     </MainWrapper>
   );
 };
