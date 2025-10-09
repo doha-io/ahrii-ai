@@ -3,6 +3,7 @@ import styled from 'styled-components';
 import About from '../components/About';
 import Publications from '../components/Publications';
 import Contact from '../components/Contact';
+import CV from '../components/CvSection';
 
 const MainWrapper = styled.main`
   margin: 0 auto;
@@ -24,7 +25,7 @@ export const ColContainer = styled.div`
   flex-direction: column;
 
   @media (max-width: 840px) {
-    text-align: center;
+    /* text-align: center; */
   }
 `;
 
@@ -67,7 +68,13 @@ const Main: React.FC = () => {
       <Publications />
       <Line />
 
+      <CV />
+      <Line />
+
       <Contact />
+
+      {/* <CVSection /> */}
+      {/* <CVSection1 /> */}
     </MainWrapper>
   );
 };

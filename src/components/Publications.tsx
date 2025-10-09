@@ -16,7 +16,7 @@ const PublicationContent = styled.div`
   }
 `;
 
-const Card = styled.div`
+export const Card = styled.div`
   background: #fff;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
   padding: 20px;
@@ -40,7 +40,7 @@ const Card = styled.div`
   }
 `;
 
-const Badge = styled.span<{ $color?: string }>`
+export const Badge = styled.span<{ $color?: string }>`
   display: inline-block;
   padding: 4px 10px;
   border-radius: 8px;
@@ -129,7 +129,7 @@ const ActionBtn = styled.a`
 
 export const PublicationsSection: React.FC = () => {
   return (
-    <Section>
+    <Section id='publications'>
       <ColContainer>
         <div>
           <SectionTitle>Publications</SectionTitle>
